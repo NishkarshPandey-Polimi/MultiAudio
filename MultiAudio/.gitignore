@@ -1,0 +1,26 @@
+# macOS
+.DS_Store
+
+# Xcode
+build/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+*.xccheckout
+*.xcscmblueprint
+
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# Distribution
+*.ipa
+*.dmg
+*.xcarchive
+*.dSYM
+*.dSYM.zip
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
